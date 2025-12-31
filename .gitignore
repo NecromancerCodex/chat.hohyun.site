@@ -1,0 +1,48 @@
+# Llama 모델 파일 (S3에서 직접 사용, GitHub에 업로드하지 않음)
+llama/app/model/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.idea
+.vscode
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Documentation (README는 제외)
+*.md
+!README.md
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Training data (큰 파일)
+llama/app/data/*.jsonl
+llama/app/preprocces/*.csv
+llama/app/preprocces/*.json
+
+# Unsloth cache
+llama/app/unsloth_compiled_cache/
+
